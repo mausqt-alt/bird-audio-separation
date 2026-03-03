@@ -1,0 +1,24 @@
+# Entornos virtuales
+venv/
+venv_birdnet/
+
+# Python
+__pycache__/
+*.pyc
+
+# Checkpoints y modelos
+checkpoints/
+
+# Outputs
+outputs/
+stems/
+
+# Archivos grandes de audio
+*.wav
+
+# VSCode
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
